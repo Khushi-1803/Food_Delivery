@@ -184,6 +184,17 @@ const Navbar = () => {
           About Us
         </button>
 
+        <button
+        type="button"
+        onClick={()=>navigate("/loop")}
+        className="
+            text-white
+            hover:text-orange-500
+            transition
+          ">
+          loop
+        </button>
+
 
         {/* CONTACT */}
 

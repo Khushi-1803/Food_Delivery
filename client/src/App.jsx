@@ -13,6 +13,7 @@ import ProductData from "./pages/ProductDetails";
 import FoodListing from "./pages/FoodListing";
 import Favourite from "./pages/Favourite";
 import Profile from "./pages/Profile";
+import Loop from "./components/Loops";
 
 import { Route, Routes } from "react-router-dom";
 
@@ -26,6 +27,8 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/dishes" element={<FoodListing />} />
+        <Route path="/loop" element={<Loop />} />
+
         <Route path="/dishes/:category" element={<FoodListing />} />
         <Route path="/dishes/:category/:id" element={<ProductData />} />
         <Route path="/aboutus" element={<Aboutus />} />
